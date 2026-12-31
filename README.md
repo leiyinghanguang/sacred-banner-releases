@@ -4,6 +4,11 @@
 
 ## 下载
 
+## 网页试玩
+
+无需安装，浏览器直接打开：[圣旗 · 网页试玩](https://leiyinghanguang.github.io/sacred-banner-web/)。首次需下载约 170 MB 模型与贴图，请等待加载页完成；之后浏览器会缓存。需要支持 WebGL 2 的现代浏览器，存档保存在本机浏览器中。
+
+
 <!-- downloads:start -->
 | 下载文件 | 版本说明与 SHA-256 |
 | --- | --- |
