@@ -12,7 +12,7 @@
 <!-- downloads:start -->
 | 下载文件 | 版本说明与 SHA-256 |
 | --- | --- |
-| [Windows x64 完整包](https://github.com/leiyinghanguang/sacred-banner-releases/releases/download/v0.12.19/Sacred-Banner-v0.12.19-Windows-x64.zip) | [v0.12.19](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.19) |
+| [Windows x64 完整包](https://github.com/leiyinghanguang/sacred-banner-releases/releases/download/v0.12.20/Sacred-Banner-v0.12.20-Windows-x64.zip) | [v0.12.20](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.20) |
 | [Android 签名 APK](https://github.com/leiyinghanguang/sacred-banner-releases/releases/download/v0.12.4/Sacred-Banner-v0.12.4-Android.apk) | [v0.12.4](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.4) |
 | [实机演示 MP4](https://github.com/leiyinghanguang/sacred-banner-releases/releases/download/v0.12.4/Sacred-Banner-v0.12.4-Gameplay.mp4) | [v0.12.4](https://github.com/leiyinghanguang/sacred-banner-releases/releases/tag/v0.12.4) |
 <!-- downloads:end -->
